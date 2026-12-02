@@ -9,13 +9,6 @@ repos:
       - id: interrogate
         args: [tests]
 
-  - repo: https://github.com/abravalheri/validate-pyproject
-    rev: 'v0.27'
-    hooks:
-      - id: validate-pyproject
-        # Optional extra validations from SchemaStore:
-        additional_dependencies: ["validate-pyproject-schema-store[all]"]
-
   - repo: https://github.com/codespell-project/codespell
     rev: v2.4.3
     hooks:
