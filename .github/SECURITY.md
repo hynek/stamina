@@ -16,8 +16,7 @@ Whenever there is a need to break compatibility, it is announced in the changelo
 
 ## Security Contact Information
 
-To report a security vulnerability, please use the [Tidelift security contact](https://tidelift.com/security).
-Tidelift will coordinate the fix and disclosure.
+To report a security vulnerability, please use GitHub's [private vulnerability reporting](https://github.com/hynek/stamina/security/advisories/new).
 
 We do **not** consider behaviors that require filesystem control or the ability to inject code by the attacker a vulnerability in *stamina* and such reports will be ignored.
 
