@@ -122,6 +122,31 @@ show_attribute_values = false
 show_root_toc_entry = false
 
 
+[project.plugins.llmstxt]
+full_output = "llms-full.txt"
+
+[project.plugins.llmstxt.sections]
+"User Guide" = [
+    "index.md",
+    "motivation.md",
+    "tutorial.md",
+    "testing.md",
+]
+"Instrumentation" = [
+    "instrumentation/index.md",
+    "instrumentation/prometheus.md",
+    "instrumentation/structlog.md",
+    "instrumentation/logging.md",
+    "instrumentation/custom.md",
+]
+"Reference" = [
+    "api.md",
+]
+"Meta" = [
+    "credits.md",
+]
+
+
 # ----------------------------------------------------------------------------
 # Markdown extensions.
 #
